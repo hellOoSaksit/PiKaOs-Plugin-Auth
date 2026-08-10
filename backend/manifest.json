@@ -67,6 +67,12 @@
       "group": "Admin",
       "name_th": "จัดการเซิร์ฟเวอร์ MCP และทักษะ",
       "name_en": "Manage MCP servers & skills"
+    },
+    {
+      "key": "backups.manage",
+      "group": "Admin",
+      "name_th": "สำรองและกู้คืนข้อมูลเซิร์ฟเวอร์",
+      "name_en": "Back up & restore the server"
     }
   ],
   "routes": [
