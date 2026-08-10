@@ -16,7 +16,7 @@ from app import plugin_loader
 _MANIFEST = Path(__file__).resolve().parent.parent / "manifest.json"
 
 # Perms Core enforces but does not declare — every one of these must be declared here.
-CROSS_CUTTING = ["options.manage", "mcp.manage"]
+CROSS_CUTTING = ["options.manage", "mcp.manage", "backups.manage"]
 
 
 @pytest.mark.parametrize("key", CROSS_CUTTING)
